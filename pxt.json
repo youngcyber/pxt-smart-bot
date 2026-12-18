@@ -1,0 +1,30 @@
+{
+    "name": "smart-bot",
+    "version": "0.1.0",
+    "description": "Unofficial competition line-following blocks for the Yahboom micro:bit smart car: calibration, If-Else, P, PD, adaptive speed, junctions, corners, gaps and missions.",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "settings": "*"
+    },
+    "files": [
+        "README.md",
+        "enums.ts",
+        "motor.ts",
+        "calibration.ts",
+        "sensor.ts",
+        "controller.ts",
+        "navigation.ts",
+        "mission.ts",
+        "main.ts",
+        "_locales/th/smart-bot-strings.json",
+        "_locales/th/smart-bot-jsdoc-strings.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "microbit"
+    ],
+    "public": true
+}
